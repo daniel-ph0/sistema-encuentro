@@ -1,0 +1,25 @@
+# Base de datos - NO SUBIR
+storage/data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Exportaciones y archivos generados
+storage/exports/*
+storage/uploads/*
+
+# Variables privadas
+.env
+.env.*
+
+# Temporales
+*.log
+*.tmp
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini

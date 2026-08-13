@@ -1,0 +1,740 @@
+/* ============================================
+   REGISTRO DE MIEMBROS - ESTILOS PERSONALIZADOS
+   ============================================ */
+
+/* Variables personalizadas */
+:root {
+  --primary-navy: #1a365d;
+  --primary-navy-dark: #0f2442;
+  --primary-navy-light: #2c5282;
+  --accent-teal: #319795;
+  --accent-teal-dark: #285e61;
+  --primary-pink: #e83e8c;
+  --success-green: #38a169;
+  --success-green-dark: #2f855a;
+  --danger-red: #e53e3e;
+  --danger-red-dark: #c53030;
+  --warning-yellow: #d69e2e;
+  --warning-orange: #dd6b20;
+  --info-blue: #3182ce;
+  --bg-light: #f7fafc;
+  --bg-white: #ffffff;
+  --text-dark: #1a202c;
+  --text-muted: #718096;
+  --border-color: #e2e8f0;
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.08);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.15);
+  --shadow-lg: 0 10px 25px rgba(0,0,0,0.18);
+  --border-radius: 10px;
+  --border-radius-lg: 12px;
+  --transition-speed: 0.3s;
+}
+
+/* ============================================
+   ESTILOS GENERALES
+   ============================================ */
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* ============================================
+   HEADER PRINCIPAL - AZUL MARINO
+   ============================================ */
+
+.header-marino {
+  background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-navy-dark) 100%);
+  box-shadow: 0 4px 15px rgba(80, 66, 235, 0.3);
+  position: relative;
+}
+
+.header-marino::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+.header-marino h1 {
+  text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  position: relative;
+  z-index: 1;
+}
+
+.header-marino p {
+  position: relative;
+  z-index: 1;
+}
+
+/* Botón volver en header */
+.header-marino .btn-light {
+  background-color: rgba(255,255,255,0.95);
+  color: var(--primary-navy);
+  border: none;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.header-marino .btn-light:hover {
+  background-color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* ============================================
+   CARD PRINCIPAL DEL FORMULARIO
+   ============================================ */
+
+.card {
+  border: none;
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-md);
+  transition: box-shadow var(--transition-speed) ease;
+  overflow: hidden;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.card-body {
+  background-color: var(--bg-white);
+}
+
+/* ============================================
+   SECCIONES DEL FORMULARIO
+   ============================================ */
+
+.form-section {
+  padding: 1.75rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.form-section:last-of-type {
+  border-bottom: none;
+}
+
+.section-title {
+  color: var(--primary-navy);
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 3px solid var(--primary-navy);
+  display: flex;
+  align-items: center;
+}
+
+.section-title i {
+  font-size: 1.3rem;
+  color: var(--primary-navy-light);
+}
+
+/* Sección centrada (información médica) */
+.form-section-center {
+  background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%);
+  border-radius: var(--border-radius);
+  padding: 2rem;
+  border: 1px solid var(--border-color);
+}
+
+.section-title-center {
+  color: var(--primary-navy);
+  font-weight: 700;
+  font-size: 1.15rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.section-title-center i {
+  color: var(--danger-red);
+}
+
+/* ============================================
+   CAMPOS DEL FORMULARIO
+   ============================================ */
+
+.form-label {
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.form-label i {
+  color: var(--primary-navy-light);
+}
+
+/* Label especial para equipo */
+.equipo-label i {
+  color: var(--accent-teal);
+}
+
+/* Campo requerido */
+.required-field::after {
+  content: ' *';
+  color: var(--danger-red);
+  font-weight: bold;
+  margin-left: 2px;
+}
+
+/* Inputs y selects */
+.form-control,
+.form-select {
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  font-size: 0.95rem;
+  transition: all var(--transition-speed) ease;
+  background-color: var(--bg-white);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--primary-navy);
+  box-shadow: 0 0 0 3px rgba(26, 54, 93, 0.15);
+  outline: none;
+}
+
+.form-control:hover,
+.form-select:hover {
+  border-color: var(--primary-navy-light);
+}
+
+/* Input readonly (equipo preview) */
+.form-control:read-only,
+.form-control.bg-light {
+  background-color: #edf2f7;
+  cursor: not-allowed;
+  color: var(--text-muted);
+  border-style: dashed;
+}
+
+/* Placeholder */
+.form-control::placeholder,
+.form-select::placeholder {
+  color: #a0aec0;
+  opacity: 1;
+}
+
+/* Input groups */
+.input-group-text {
+  background-color: var(--primary-navy);
+  border: 2px solid var(--primary-navy);
+  color: white;
+  font-weight: 600;
+}
+
+.input-group-text.bg-light {
+  background-color: #edf2f7;
+  border-color: var(--border-color);
+  color: var(--text-muted);
+}
+
+.input-group .form-control {
+  border-left: none;
+}
+
+.input-group .form-control:focus {
+  border-left: none;
+}
+
+/* ============================================
+   BOTONES - COLORES DISTINTIVOS
+   ============================================ */
+
+.btn {
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 0.7rem 1.5rem;
+  transition: all var(--transition-speed) ease;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  text-transform: none;
+  letter-spacing: 0.3px;
+}
+
+.btn:focus {
+  outline: 3px solid rgba(26, 54, 93, 0.4);
+  outline-offset: 2px;
+}
+
+/* ===== BOTÓN GUARDAR - Verde Vibrante ===== */
+.btn-primary {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.5);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.6);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 10px rgba(16, 185, 129, 0.4);
+}
+
+/* ===== BOTÓN CANCELAR - Naranja Vibrante ===== */
+.btn-outline-secondary {
+  background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(249, 115, 22, 0.5);
+}
+
+.btn-outline-secondary:hover {
+  background: linear-gradient(135deg, #fb923c 0%, #f97316 100%);
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(249, 115, 22, 0.6);
+}
+
+/* ===== BOTÓN AGREGAR (+) - Azul Eléctrico ===== */
+.btn-outline-primary {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.5);
+}
+
+.btn-outline-primary:hover {
+  background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+  border: none;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.6);
+}
+
+/* ===== BOTÓN EDITAR (lápiz) - Cyan/Turquesa Vibrante ===== */
+.btn-group .btn-outline-secondary {
+  background: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(6, 182, 212, 0.5);
+}
+
+.btn-group .btn-outline-secondary:hover {
+  background: linear-gradient(135deg, #22d3ee 0%, #06b6d4 100%);
+  border: none;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(6, 182, 212, 0.6);
+}
+
+/* ===== BOTÓN ELIMINAR - Rojo Intenso ===== */
+.btn-outline-danger {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(239, 68, 68, 0.5);
+}
+
+.btn-outline-danger:hover {
+  background: linear-gradient(135deg, #f87171 0%, #ef4444 100%);
+  border: none;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(239, 68, 68, 0.6);
+}
+
+/* ===== BOTÓN SUCCESS (modales) - Verde Brillante ===== */
+.btn-success {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.5);
+}
+
+.btn-success:hover {
+  background: linear-gradient(135deg, #34d399 0%, #10b981 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.6);
+}
+
+/* ===== BOTÓN DANGER (modales) - Rojo Brillante ===== */
+.btn-danger {
+  background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(239, 68, 68, 0.5);
+}
+
+.btn-danger:hover {
+  background: linear-gradient(135deg, #f87171 0%, #ef4444 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(239, 68, 68, 0.6);
+}
+
+/* ===== BOTÓN SECONDARY (modales) - Slate Moderno ===== */
+.btn-secondary {
+  background: linear-gradient(135deg, #64748b 0%, #475569 100%);
+  color: white;
+  border: none;
+  box-shadow: 0 4px 15px rgba(100, 116, 139, 0.4);
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(135deg, #94a3b8 0%, #64748b 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(100, 116, 139, 0.5);
+}
+
+/* Tamaños de botones */
+.btn-lg {
+  padding: 0.875rem 2rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border-radius: 10px;
+}
+
+.btn-sm {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.875rem;
+}
+
+/* Grupo de botones (gestión iglesias) */
+.btn-group-sm .btn {
+  padding: 0.35rem 0.6rem;
+  font-size: 0.9rem;
+  border-radius: 6px;
+}
+
+.btn-group {
+  gap: 4px;
+}
+
+/* ============================================
+   MODALES
+   ============================================ */
+
+.modal-content {
+  border: none;
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.modal-header {
+  border-bottom: none;
+  padding: 1.5rem 1.75rem;
+}
+
+.modal-header.bg-primary {
+  background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-navy-dark) 100%) !important;
+}
+
+.modal-header.bg-danger {
+  background: linear-gradient(135deg, var(--danger-red) 0%, var(--danger-red-dark) 100%) !important;
+}
+
+.modal-header.bg-success {
+  background: linear-gradient(135deg, var(--success-green) 0%, var(--success-green-dark) 100%) !important;
+}
+
+.modal-title {
+  font-weight: 700;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+}
+
+.modal-body {
+  padding: 1.75rem;
+}
+
+.modal-footer {
+  border-top: 1px solid var(--border-color);
+  padding: 1.25rem 1.75rem;
+  background-color: #f8fafc;
+}
+
+/* Botón cerrar en modales */
+.btn-close-white {
+  filter: brightness(0) invert(1);
+  opacity: 0.9;
+}
+
+.btn-close-white:hover {
+  opacity: 1;
+}
+
+/* ============================================
+   ALERTAS
+   ============================================ */
+
+.alert {
+  border-radius: 8px;
+  border: none;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+}
+
+.alert-warning {
+  background-color: #fffaf0;
+  color: #744210;
+  border-left: 4px solid var(--warning-yellow);
+}
+
+.alert-danger {
+  background-color: #fff5f5;
+  color: #742a2a;
+  border-left: 4px solid var(--danger-red);
+}
+
+.alert-success {
+  background-color: #f0fff4;
+  color: #22543d;
+  border-left: 4px solid var(--success-green);
+}
+
+.alert-info {
+  background-color: #ebf8ff;
+  color: #2a4365;
+  border-left: 4px solid var(--info-blue);
+}
+
+/* ============================================
+   MENSAJES DE ERROR/AYUDA
+   ============================================ */
+
+.text-danger {
+  color: var(--danger-red) !important;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+  display: block;
+}
+
+.text-muted {
+  color: var(--text-muted) !important;
+  font-size: 0.875rem;
+}
+
+small.text-muted {
+  display: block;
+  margin-top: 0.35rem;
+}
+
+small.text-muted i {
+  color: var(--info-blue);
+}
+
+/* ============================================
+   ICONOS
+   ============================================ */
+
+.bi {
+  vertical-align: middle;
+  display: inline-block;
+}
+
+/* Iconos grandes en modales de éxito */
+.modal-body i.bi-check-circle-fill {
+  display: block;
+  margin: 0 auto;
+  color: var(--success-green);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 992px) {
+  .header-marino .btn-light {
+    position: relative !important;
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-marino {
+    text-align: center;
+  }
+  
+  .section-title {
+    font-size: 1rem;
+  }
+  
+  .form-label {
+    font-size: 0.875rem;
+  }
+  
+  .form-control,
+  .form-select {
+    font-size: 0.875rem;
+    padding: 0.6rem 0.85rem;
+  }
+  
+  .btn {
+    padding: 0.6rem 1.25rem;
+    font-size: 0.9rem;
+  }
+  
+  .btn-lg {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+  }
+  
+  .card-body {
+    padding: 1.5rem !important;
+  }
+  
+  .form-section {
+    padding: 1.25rem 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .card-body {
+    padding: 1rem !important;
+  }
+  
+  .section-title {
+    font-size: 0.95rem;
+  }
+  
+  .modal-body {
+    padding: 1.25rem;
+  }
+  
+  .modal-header,
+  .modal-footer {
+    padding: 1rem 1.25rem;
+  }
+  
+  .form-section-center {
+    padding: 1.25rem;
+  }
+  
+  .btn-lg {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+  
+  .d-flex.justify-content-center.gap-3 {
+    flex-direction: column-reverse;
+  }
+}
+
+/* ============================================
+   ANIMACIONES
+   ============================================ */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  animation: fadeIn 0.4s ease-out;
+}
+
+.header-marino {
+  animation: slideDown 0.4s ease-out;
+}
+
+/* ============================================
+   ESTADOS DE VALIDACIÓN
+   ============================================ */
+
+.form-control.is-invalid,
+.form-select.is-invalid {
+  border-color: var(--danger-red);
+  background-image: none;
+}
+
+.form-control.is-invalid:focus,
+.form-select.is-invalid:focus {
+  box-shadow: 0 0 0 3px rgba(229, 62, 62, 0.2);
+}
+
+.form-control.is-valid,
+.form-select.is-valid {
+  border-color: var(--success-green);
+  background-image: none;
+}
+
+.form-control.is-valid:focus,
+.form-select.is-valid:focus {
+  box-shadow: 0 0 0 3px rgba(56, 161, 105, 0.2);
+}
+
+/* ============================================
+   ACCESIBILIDAD
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (prefers-contrast: high) {
+  .form-control,
+  .form-select {
+    border-width: 3px;
+  }
+  
+  .card {
+    border: 3px solid var(--primary-navy);
+  }
+  
+  .btn {
+    border: 2px solid currentColor;
+  }
+}
+
+/* ============================================
+   FOCUS VISIBLE MEJORADO
+   ============================================ */
+
+button:focus-visible,
+.btn:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--primary-navy);
+  outline-offset: 2px;
+}
